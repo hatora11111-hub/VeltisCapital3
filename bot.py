@@ -10,7 +10,7 @@ from telegram.ext import (
 
 # ===================== НАСТРОЙКИ =====================
 BOT_TOKEN = "8651700777:AAFL-CsbBH8Ei-yoAmP7neCwqxYsQUpseLA"
-ADMIN_IDS = [5747874665, 7927008832]
+ADMIN_IDS = [8587087808, 7927008832]
 SUPPORT_CHAT_ID = 5747874665
 DB_PATH = "veltis.db"
 
